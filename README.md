@@ -2,6 +2,8 @@
 
 Monorepo of JS utility packages for WalletConnect
 
+This documentation has been improved for better clarity and user experience.
+
 ## Setup
 
 1. Clone the repository:
